@@ -5,6 +5,7 @@ Load necessary modules (probably just add these lines to your `~/.bashrc`):
     module load gcc-4.9
     module load OpenBLAS
     module load cuda-7.0
+    module load fbcunn
     export CC=gcc
     export CXX=g++
 
